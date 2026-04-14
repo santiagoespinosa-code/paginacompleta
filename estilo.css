@@ -1,0 +1,71 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: burlywood;
+}
+#contenedor{
+    border: 4px solid rgb(39, 3, 3);
+    margin: 30px;
+    padding: 25px;
+    background-color: rgb(255, 220, 174);
+}
+header{
+    border: 3px solid rgb(175, 114, 114);
+    background-color: rgb(221, 181, 133);
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(180, 93, 87);
+    font-weight: bold;
+}
+.tarjetas{
+    border: 3px solid rgb(158, 98, 98);
+    background-color: rgb(221, 173, 141);
+    padding: 20pt;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.card{
+    border: 20px solid rgb(158, 91, 91);
+    padding: 10pt;
+    margin: 10px;
+    background-color: rgb(221, 168, 107);
+    border-radius: 10px;
+    width: 30%;
+}
+.info{
+    border: 10px burlywood;
+    background-color: rgb(163, 84, 84);
+    padding: 20pt;
+    margin-bottom: 20px;
+}
+footer{
+    border: 4px burlywood;
+    background-color: 4px solid rgb(163, 83, 83);
+    padding: 20pt;
+    text-align: center;
+
+}
+nav{
+    background-color: burlywood;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+@media(max-width:768px){
+    .tarjetas{
+        flex-direction: column;
+        align-items: center;
+    }
+    .card{
+        width: 90%;
+    }
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+}
